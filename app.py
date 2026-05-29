@@ -41,3 +41,5 @@ class Handler(BaseHTTPRequestHandler):
 
 server = HTTPServer(("0.0.0.0", 5000), Handler)
 server.serve_forever()
+
+print("API started")
